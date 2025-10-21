@@ -1,0 +1,5 @@
+Flask
+Flask-Cors
+geopandas
+rasterio
+# Add other dependencies here as the project grows
