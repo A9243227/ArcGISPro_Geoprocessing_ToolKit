@@ -1,5 +1,12 @@
+import os
+import sys
 from flask import Flask
 from flask_cors import CORS
+
+# Add the project root directory to the Python path
+project_root = os.path.abspath(os.path.dirname(__file__))
+if project_root not in sys.path:
+    sys.path.insert(0, project_root)
 
 # Import blueprints
 from derg.routes import derg_bp
